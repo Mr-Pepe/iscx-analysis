@@ -14,6 +14,7 @@ logger = logging.getLogger(__name__)
 
 pcap_path = Path("./datasets/pcaps")
 save_dir_path = Path("./datasets/flows")
+save_dir_path.mkdir(parents=True, exist_ok=True)
 
 for i_pcap_file, pcap_file in enumerate(pcap_path.glob("*.pcap")):
 

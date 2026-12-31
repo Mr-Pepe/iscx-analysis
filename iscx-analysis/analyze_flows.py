@@ -110,11 +110,11 @@ for app in app_names:
     n_unambiguous_packets_total += n_unambiguous_packets_this_app
 
 print(
-    f"{n_unique_flows_total / n_flows_total:.2f}% of all flows can be associated "
+    f"{n_unique_flows_total / n_flows_total:.2%} of all flows can be associated "
     "with a specific application"
 )
 print(
-    f"{n_unambiguous_packets_total / n_packets_total:.2f}% of all packets can be "
+    f"{n_unambiguous_packets_total / n_packets_total:.2%} of all packets can be "
     "associated with a specific application"
 )
 
